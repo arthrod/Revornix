@@ -33,7 +33,7 @@ langchain==1.2.0
 langchain_openai==1.1.6
 langchain_core==1.2.6
 fastmcp==2.14.1
-lightrag-hku==1.4.9
+lightrag-hku==1.4.13rc1
 google-auth==2.41.1
 tencentcloud-sdk-python==3.1.12
 sentence_transformers==5.2.0
