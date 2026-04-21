@@ -7,7 +7,7 @@ httpx==0.28.1
 openai==1.109.1
 pydantic==2.11.10
 pymilvus[model]==2.6.5
-python-dotenv==1.1.1
+python-dotenv==1.2.2
 redis==6.4.0
 SQLAlchemy==2.0.43
 chonkie==1.5.0
