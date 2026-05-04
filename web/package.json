@@ -100,7 +100,7 @@
     "tailwind-merge": "^3.4.0",
     "tailwindcss-animate": "^1.0.7",
     "unified": "^11.0.5",
-    "uuid": "^11.1.0",
+    "uuid": "^14.0.0",
     "vaul": "^1.1.2",
     "velite": "^0.2.4",
     "zod": "^3.25.76",
