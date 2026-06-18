@@ -16,7 +16,7 @@ chonkie==1.5.0
 celery==5.5.3
 tiktoken==0.11.0
 apscheduler==3.11.0
-pyJWT==2.10.1
+pyJWT==2.13.0
 python-jose==3.5.0
 opencv-python-headless==4.12.0.88
 playwright==1.57.0
